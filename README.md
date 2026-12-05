@@ -1,12 +1,8 @@
-# 🚲 Seoul Bike Rental Analysis Dashboard
+# 🚲 Seoul Bike Rental Data Analysis Dashboard
+An interactive Power BI report built to explore bike rental demand in Seoul, focusing on seasons, hourly trends, weather and holidays.
 
-A Power BI report exploring how season, time of day, weather and holidays affect bike rentals in Seoul.
-
-<img width="1087" height="611" alt="image" src="https://github.com/user-attachments/assets/7e7405ca-9f31-4e51-9294-70ecf99a6b6d" />
-
-
-## 📌 Purpose
-To find when bike demand rises or falls, so that bike availability and maintenance can be planned better.
+## 📝 Short Description / Purpose
+The Seoul Bike Rental Dashboard is a visual and analytical Power BI report that studies 8,760 hourly records to show when and why bike demand changes. It is intended for bike-sharing operators, city transport planners and data analysts who want to plan bike supply better.
 
 ## 🛠️ Tech Stack
 - 📊 **Power BI Desktop**: report and visuals
@@ -20,13 +16,13 @@ Seoul Bike Sharing Demand dataset (UCI Machine Learning Repository).
 
 ## ✨ Features / Highlights
 
-### Business Problem
+### • Business Problem
 Bike demand changes a lot with time and weather. Poor planning can mean too few bikes at busy hours and idle bikes at quiet ones.
 
-### Goal
+### • Goal of the Dashboard
 Identify the main patterns in rental demand through one simple dashboard.
 
-### Key Visuals
+### • Walkthrough of Key Visuals
 | Question | Visual | Finding |
 |---|---|---|
 | Total rentals? | Card | 6.17M |
@@ -38,13 +34,19 @@ Identify the main patterns in rental demand through one simple dashboard.
 | Holiday share of total? | Donut | Holidays 3.5%, non-holidays 96.5% |
 | Season contribution? | Waterfall | Summer 37%, Autumn 29%, Spring 26%, Winter 8% |
 
-### 💡 Business Impact & Insights
+### • Business Impact & Insights
 - Keep more bikes available around 8 AM and 5–7 PM
 - Schedule major maintenance in winter or late night (around 4–5 AM)
 - Use weather forecasts to plan bike supply
 - Try holiday and winter offers to lift demand
 
 *Note: the 96.5% non-holiday share is mainly because there are far more non-holiday hours. The average comparison is fairer.*
+
+## 📸 Screenshots / Demo
+Dashboard preview:
+
+<img width="1085" height="608" alt="Seoul Bike Rental Data Analysis Report screenshot" src="https://github.com/user-attachments/assets/04bf34af-0d3b-4944-9910-8bf6ce36e23a" />
+
 
 ## 🖥️ How to View
 1. Download the `.pbix` file
