@@ -45,7 +45,7 @@ Identify the main patterns in rental demand through one simple dashboard.
 ## 📸 Screenshots / Demo
 Dashboard preview:
 
-<img width="1085" height="608" alt="Seoul Bike Rental Data Analysis Report screenshot" src="https://github.com/user-attachments/assets/04bf34af-0d3b-4944-9910-8bf6ce36e23a" />
+<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/fcd169bc-6ef6-4cfc-a0f7-e8a3143d0e47" />
 
 
 ## 🖥️ How to View
