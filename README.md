@@ -44,8 +44,8 @@ Identify the main patterns in rental demand through one simple dashboard.
 
 ## 📸 Screenshots / Demo
 Dashboard preview:
+<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/d3ef9588-e376-4bd3-9fb6-e0cf3dcabf8e" />
 
-<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/fcd169bc-6ef6-4cfc-a0f7-e8a3143d0e47" />
 
 
 ## 🖥️ How to View
