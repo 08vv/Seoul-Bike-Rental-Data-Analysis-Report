@@ -2,7 +2,7 @@
 
 A Power BI report exploring how season, time of day, weather and holidays affect bike rentals in Seoul.
 
-![Dashboard](dashboard.jpg)
+![Dashboard](Seoul Bike Rental Data Analysis Report screenshot.jpg)
 
 ## 📌 Purpose
 To find when bike demand rises or falls, so that bike availability and maintenance can be planned better.
