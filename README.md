@@ -1,6 +1,10 @@
 # 🚲 Seoul Bike Rental Data Analysis Dashboard
 An interactive Power BI report built to explore bike rental demand in Seoul, focusing on seasons, hourly trends, weather and holidays.
 
+## 📸 Screenshots / Demo
+Dashboard preview:
+<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/d3ef9588-e376-4bd3-9fb6-e0cf3dcabf8e" />
+
 ## 📝 Short Description / Purpose
 The Seoul Bike Rental Dashboard is a visual and analytical Power BI report that studies 8,760 hourly records to show when and why bike demand changes. It is intended for bike-sharing operators, city transport planners and data analysts who want to plan bike supply better.
 
@@ -41,12 +45,6 @@ Identify the main patterns in rental demand through one simple dashboard.
 - Try holiday and winter offers to lift demand
 
 *Note: the 96.5% non-holiday share is mainly because there are far more non-holiday hours. The average comparison is fairer.*
-
-## 📸 Screenshots / Demo
-Dashboard preview:
-<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/d3ef9588-e376-4bd3-9fb6-e0cf3dcabf8e" />
-
-
 
 ## 🖥️ How to View
 1. Download the `.pbix` file
